@@ -1,0 +1,12 @@
+pojo\Name.class
+pojo\Address.class
+pojo\Cart.class
+routes\Routes.class
+utils\ConfigReader.class
+pojo\User.class
+pojo\Product.class
+testCases\BaseClass.class
+pojo\ProductItem.class
+testCases\ProductTestCases.class
+pojo\GeoLocation.class
+payloads\Payload.class
